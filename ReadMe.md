@@ -1,5 +1,19 @@
-# 💫 About Me:
-👋 Hi, I'm Punit Sanju Medar<br><br>🎓 MCA Student at PES University, Bengaluru<br>💻 Aspiring Software Engineer | Full Stack Developer | AI/ML Enthusiast<br><br>🚀 Passionate about building practical applications using Python, React.js, and AI technologies.<br><br>🛠️ Currently working on MeetingMind, an AI-powered meeting transcription and summarization application.<br><br>🌱 Learning more about Machine Learning, Full Stack Development, and intelligent software systems.<br><br>🤝 Open to internships, collaborative projects, and opportunities to learn and grow.<br><br>📫 LinkedIn: https://www.linkedin.com/in/punit-medar-05b433372/<br><br>🔗 GitHub: https://github.com/Punitmedar
+## About
+
+MCA student at PES University, Bengaluru, focused on software development and applied AI.
+
+I work primarily with Python and JavaScript, building web applications and exploring practical AI/ML integrations.
+
+### Currently Working On
+- MeetingMind — AI-powered meeting transcription and summarization.
+- Exploring full-stack development, backend engineering, and machine learning.
+
+### Interests
+Software Engineering · Full Stack Development · Artificial Intelligence · Machine Learning
+
+### Connect
+- LinkedIn: https://www.linkedin.com/in/punit-medar-05b433372/
+- Email: punitmedar254@gmail.com
 
 
 ## 🌐 Socials:
